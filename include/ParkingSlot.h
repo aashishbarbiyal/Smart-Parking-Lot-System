@@ -58,6 +58,11 @@ public:
 
     }
 
+    Vehicle* getParkedVehicle()
+    {
+        return parkedVehicle;
+    }
+
 
 
 
