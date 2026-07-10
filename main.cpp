@@ -3,16 +3,18 @@
 #include "include/Car.h"
 #include "include/Bike.h"
 #include "include/Truck.h"
+#include "include/ParkingSlot.h"
 
 using namespace std;
 
 int main()
 {
-    Car car("UK07AB1234","Aashish");
-    Bike bike("DL01AB1111","Rahul");
-    Truck truck("HR55XY9999","Mohit");
-
-    cout << car.getType() << endl;
-    cout << bike.getType() << endl;
-    cout << truck.getType() << endl;
+    ParkingSlot slot1(1);
+    slot1.display();
+    Bike bike("UK06M2124","Aashish Barbiyal");
+    slot1.parkVehicle(&bike);
+    slot1.display();
+    slot1.removeVehicle();
+    slot1.display();
+    
 }
