@@ -7,7 +7,7 @@ class ParkingSlot
 {
 private:
     int slotNumber;
-    Vehicle* parkedVehicle;
+    Vehicle *parkedVehicle;
 
 public:
     ParkingSlot(int number)
@@ -21,9 +21,10 @@ public:
         return parkedVehicle == nullptr;
     }
 
-    bool parkVehicle(Vehicle* vehicle)
+    bool parkVehicle(Vehicle *vehicle)
     {
-        if(!isAvailable()){
+        if (!isAvailable())
+        {
             return false;
         }
 
@@ -33,39 +34,40 @@ public:
 
     bool removeVehicle()
     {
-        if(isAvailable()){
+        if (isAvailable())
+        {
             return false;
         }
 
         parkedVehicle = nullptr;
         return true;
-
     }
 
     void display()
     {
-        cout<< "Slot Number     : " << slotNumber << endl;
+        cout << "Slot Number     : " << slotNumber << endl;
 
-        if(isAvailable()){
+        if (isAvailable())
+        {
             cout << "Status          : Empty" << endl;
             return;
         }
 
-        cout<< "Status          : Occupied" << endl;
-        cout<< "Vehicle Type    : " << parkedVehicle->getType() << endl;
-        cout<< "Vehicle Number  : " << parkedVehicle->getVehicleNumber() <<endl;
-        cout<< "Owner Name      : " << parkedVehicle->getOwnerName() <<endl;
-
+        cout << "Status          : Occupied" << endl;
+        cout << "Vehicle Type    : " << parkedVehicle->getType() << endl;
+        cout << "Vehicle Number  : " << parkedVehicle->getVehicleNumber() << endl;
+        cout << "Owner Name      : " << parkedVehicle->getOwnerName() << endl<<endl;
     }
 
-    Vehicle* getParkedVehicle()
+    Vehicle *getParkedVehicle()
     {
         return parkedVehicle;
     }
 
-
-
-
+    int getSlotNumber()
+    {
+        return slotNumber;
+    }
 };
 
 #endif

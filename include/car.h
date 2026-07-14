@@ -6,11 +6,9 @@
 class Car : public Vehicle
 {
 public:
-
     Car(string number, string owner)
         : Vehicle(number, owner)
     {
-
     }
 
     string getType() override
@@ -18,6 +16,10 @@ public:
         return "Car";
     }
 
+    double getHourlyRate() const override
+    {
+        return 40;
+    }
 };
 
 #endif

@@ -30,6 +30,8 @@ public:
     {
         return ownerName;
     }
+
+    virtual double getHourlyRate() const = 0;
 };
 
 #endif
